@@ -1,0 +1,41 @@
+.card{
+    @apply p-8 pb-20
+}
+
+
+.cardHeader{
+    @apply space-y-3 items-start
+}
+
+.cardTitle{
+    @apply flex flex-row-reverse items-center text-4xl font-semibold
+}
+
+.cardDescription{
+    @apply text-base font-medium
+}
+
+.cardContent{
+    @apply w-full bg-white p-6
+}
+
+.section{
+    @apply mb-4 space-y-2
+}
+
+.label{
+    @apply text-base text-[16px] font-medium
+}
+
+.input{
+    @apply w-full border-2  p-2 rounded-md
+}
+
+.button{
+    @apply text-center mt-8 bg-primary text-primary-foreground hover:bg-primary/80 py-2 px-4 rounded-md w-full
+}
+
+.errorMessage{
+    @apply text-red-500 text-base mt-1
+}
+

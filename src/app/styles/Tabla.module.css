@@ -1,0 +1,51 @@
+.card{
+    @apply bg-white rounded-[10px] p-4 px-8 shadow-black shadow-sm
+}
+
+.cardTitle{
+    @apply text-4xl font-bold flex flex-row items-center space-x-20
+}
+
+.cardDescription{
+    @apply text-base font-medium text-gray-600 mb-4
+}
+
+.h1{
+    @apply text-lg font-medium mb-4
+}
+
+.section{
+    @apply grid sm:grid-cols-2 lg:grid-cols-3 gap-4
+}
+
+.input{
+    @apply p-2 border rounded-md bg-[var(--input)] text-[var(--foreground)]
+}
+
+.table{
+    @apply w-full bg-white shadow-md rounded
+}
+
+.sectionTable{
+    @apply overflow-x-auto border-solid border-2 border-black rounded-sm mb-10
+}
+
+.titleTable{
+    @apply flex items-center text-xl text-left ml-6 my-2 
+}
+
+.th{
+    @apply py-2 px-4 text-left bg-white border-b-2 text-sm
+}
+
+.cardContent{
+    @apply bg-[var(--card)] py-6 rounded-lg my-8 mx-auto
+}
+
+.button{
+    @apply px-4 py-2 rounded-md  ml-2
+}
+
+.tableCellStyles{
+    @apply py-2 px-4 text-foreground text-sm text-left border-b-2 border-gray-200
+}

@@ -1,0 +1,7 @@
+.input{
+    @apply border-2 text-[15px] font-medium
+}
+
+.label{
+    @apply text-base
+}

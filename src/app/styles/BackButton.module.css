@@ -1,0 +1,7 @@
+.button{
+    @apply bg-white text-black my-2 text-base hover:text-white 
+}
+
+.icon{
+    @apply h-4 w-4 mr-2
+}

@@ -1,0 +1,23 @@
+.container {
+  @apply ml-2 mr-2 mt-1 flex justify-between items-center rounded-lg px-4 py-4 sm:px-2 md:px-4 lg:px-8 xl:px-12 2xl:px-14 h-auto text-black;
+}
+
+.logo {
+  @apply m-1 ml-4 sm:ml-6 md:ml-8 lg:ml-10 order-first font-bold font-sans sm:text-xl md:text-xl lg:text-3xl xl:text-4xl italic;
+}
+
+.link {
+  @apply p-1 pl-5 pr-5 rounded-sm text-white text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl;
+}
+
+.item {
+  @apply items-center;
+}
+
+.icon {
+  @apply h-[5px] w-[5px] mr-2;
+}
+
+.mainIcon {
+  @apply h-4 w-4 mr-2;
+}

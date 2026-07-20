@@ -1,0 +1,3 @@
+.label{
+    @apply block text-base text-[15px] font-medium text-gray-900 mb-2
+}
